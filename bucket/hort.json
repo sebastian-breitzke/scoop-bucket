@@ -1,19 +1,19 @@
 {
-    "version": "1.5.1",
+    "version": "1.6.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gefuege/hort/releases/download/v1.5.1/hort_1.5.1_windows_amd64.zip",
+            "url": "https://github.com/gefuege/hort/releases/download/v1.6.0/hort_1.6.0_windows_amd64.zip",
             "bin": [
                 "hort.exe"
             ],
-            "hash": "eb7bd86aad65b66844cdb7f121d2ddb4f08dbf4037a034d34ebfd1b8e794560e"
+            "hash": "82b364fec9354809e9f479eb6856de2c2e8b5b0b7604b17073d754423e1b8523"
         },
         "arm64": {
-            "url": "https://github.com/gefuege/hort/releases/download/v1.5.1/hort_1.5.1_windows_arm64.zip",
+            "url": "https://github.com/gefuege/hort/releases/download/v1.6.0/hort_1.6.0_windows_arm64.zip",
             "bin": [
                 "hort.exe"
             ],
-            "hash": "f216fcd9f1bcc6dbc86cd37c112b16122477a5f313c769bcfd0ede97e5bf06bf"
+            "hash": "231aeb813b4cbef8e6e05355e246ae8826dd9e9bf2d65eb5592130a3885a9bca"
         }
     },
     "homepage": "https://github.com/gefuege/hort",
